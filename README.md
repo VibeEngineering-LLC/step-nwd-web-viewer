@@ -1,5 +1,11 @@
 # step-nwd-web-viewer
 
+> **Unofficial project.** Not affiliated with, endorsed, sponsored or approved by Autodesk, Inc., Dassault Systèmes or Adobe Inc.
+> Navisworks, SolidWorks and other product names are trademarks of their owners and are used here only to identify file-format compatibility.
+>
+> **Неофициальный проект.** Не связан с Autodesk, Inc., Dassault Systèmes и Adobe Inc., не одобрен и не спонсирован ими.
+> Navisworks, SolidWorks и другие названия продуктов — обозначения их владельцев; используются только для указания совместимости с форматами файлов.
+
 Инструмент для просмотра 3D-файлов в браузере: превращает **STEP**, **3D-PDF (PRC)** и **Navisworks NWD** в модель GLB и собирает из неё одну HTML-страницу с навигацией и сечениями. Сервер не нужен: страницу можно открыть двойным щелчком, выложить на GitHub Pages или вставить в любую статику.
 
 ## Возможности страницы
